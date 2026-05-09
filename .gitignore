@@ -1,0 +1,32 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual env and local env files
+.venv/
+venv/
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# Tooling cache
+.ruff_cache/
+.pytest_cache/
+*.cache
+
+# OS metadata
+.DS_Store
+
+# Conversion artifacts
+*.onnx
+*.tflite
+*.pt
+*.bin
+
+# Generated calibration data
+calibration_dataset/
+
+# Downloaded model directories inside examples
+**/model/
